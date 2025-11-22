@@ -1,0 +1,34 @@
+.contact {
+  background-color: var(--black-color);
+  color: var(--white-color);
+  height: 70vh;
+
+  gap: 30px;
+}
+.contact h2 {
+  font-size: 2.5rem;
+}
+.contact p {
+  text-align: center;
+  color: var(--white-color);
+}
+.contact button {
+  background-color: var(--green-color);
+  border-radius: 5px;
+  padding: 10px 30px;
+
+  width: 100%;
+}
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact__form input,
+textarea {
+  padding: 10px 40px;
+  width: 300px;
+
+  border-radius: 10px;
+}

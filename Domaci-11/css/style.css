@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Css Files Imports */
+@import url(./sections/header.css);
+@import url(./sections/hero.css);
+@import url(./sections/about.css);
+@import url(./sections/testimonial.css);
+@import url(./sections/recent.css);
+@import url(./sections/contact.css);
+@import url(./sections/footer.css);
+
+:root {
+  --raleway-display: "Raleway", serif;
+
+  --black-color: #020202;
+  --gray-color: #343333;
+  --white-color: #fff;
+  --lightGray-color: #ffffffb7;
+  --green-color: #529617ef;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: var(--lightGray-color);
+}
+li {
+  list-style: none;
+}
+p {
+  color: var(--gray-color);
+  font-family: var(--raleway-display);
+  font-weight: 200;
+  font-size: 0.9rem;
+  line-height: 18px;
+}
+button {
+  border-style: none;
+  color: var(--white-color);
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

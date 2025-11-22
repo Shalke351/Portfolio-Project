@@ -1,0 +1,41 @@
+.recent-work {
+  width: 70%;
+  margin: 0 auto;
+  height: 90vh;
+
+  gap: 15px;
+  margin-top: 50px;
+}
+.recent-work__title {
+  text-align: center;
+  margin: 30px 0;
+}
+.recent-work__title h2 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+
+.recent-work__items {
+  gap: 30px;
+
+  width: 100%;
+  margin: 0 auto;
+}
+.recent-work__item {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.recent-work__item img {
+  width: 100%;
+}
+
+.recent-work__item button {
+  background-color: var(--green-color);
+
+  width: 150px;
+  border-radius: 5px;
+  padding: 10px 30px;
+  text-align: center;
+}

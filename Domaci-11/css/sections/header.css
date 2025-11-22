@@ -1,0 +1,25 @@
+.header__nav {
+  background-color: var(--black-color);
+  width: 100%;
+}
+
+.header__menu {
+  gap: 40px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto;
+
+  background-color: var(--gray-color);
+  font-family: var(--raleway-display);
+  font-weight: 100;
+  font-size: 1rem;
+
+  border-radius: 0 0 10px 10px;
+}
+.header__social-links {
+  gap: 10px;
+}
+
+.header__social-links a {
+  font-size: 1.2rem;
+}

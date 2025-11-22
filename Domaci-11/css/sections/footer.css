@@ -1,0 +1,10 @@
+footer {
+  background-color: var(--gray-color);
+  height: 50px;
+}
+footer p {
+  color: var(--white-color);
+}
+.red-heart {
+  color: rgba(253, 4, 4, 0.592);
+}

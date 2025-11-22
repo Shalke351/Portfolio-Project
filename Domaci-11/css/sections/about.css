@@ -1,0 +1,73 @@
+.about {
+  gap: 30px;
+}
+.about__title {
+  gap: 10px;
+  margin-top: 20px;
+}
+.about__title h2 {
+  font-size: 2.5rem;
+}
+.about__title p {
+  text-align: center;
+}
+
+.about__item {
+  width: 70%;
+  margin: 0 auto;
+
+  gap: 20px;
+}
+
+.about__item__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  height: 250px;
+}
+.about__item__content button {
+  margin-top: auto;
+  padding: 10px 30px;
+  width: 250px;
+  border-radius: 5px;
+
+  background-color: rgb(252, 165, 2);
+}
+
+.about__item__content h5 {
+  color: rgb(252, 165, 2);
+  background-color: rgb(239, 220, 183);
+
+  width: 50px;
+  padding: 3px;
+  margin-top: 20px;
+  border-radius: 10px;
+
+  text-align: center;
+}
+.about__item__image {
+  flex: 1;
+}
+.about__item__image img {
+  width: 250px;
+  height: 250px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+#edTech {
+  background-color: lightblue;
+  color: blue;
+}
+#edTechButton {
+  background-color: blue;
+}
+#pharma {
+  background-color: lightgreen;
+  color: green;
+}
+#pharmaButton {
+  background-color: var(--green-color);
+}
